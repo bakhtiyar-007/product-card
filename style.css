@@ -1,0 +1,79 @@
+
+
+body {
+  font-family: Montserrat, sans-serif;
+  font-size: 13px;
+}
+
+.title {
+  font-size: 70px;
+  font-weight: 400;
+  line-height: 78px;
+  margin: 0;
+  text-align: center;
+  color: #515076;
+}
+
+.product-category {
+    font-size: 12px;
+  line-height: 24px;
+  margin-bottom: 0px;
+  color: #a5a3b9;
+}
+.card-pro {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 0px;
+  color: #515076;
+  margin-bottom: 20px;
+}
+
+.product-image {
+  width: 290px;
+  height: 245px;
+  margin-bottom: 30px;
+}
+.main-text {
+ font-size: 13px;
+ line-height: 18px;
+ margin-bottom: 5px;
+ color: #515076;
+}
+
+.card {
+  padding: 25px;
+}
+.compound-text {
+  font-size: 13px;
+  line-height: 18px;
+  color: #515076;
+  margin-top: 5px;
+} 
+
+.price-label {
+   font-weight: 700;
+  color: #515076;
+  font-size: 20px;
+  line-height: 45px;
+}
+
+.price {
+  font-weight: 400;
+  color: #515076;
+  font-size: 20px;
+  line-height: 24px;
+  margin-left: 140px;
+}
+
+
+.product-list {
+ list-style-type: none;
+    background-color: #F7F7FA;
+    width: 340px;
+    height: 573px;
+}
+
+.items-list {
+  padding-left: 15px;
+  margin-bottom: 25px;
+}
